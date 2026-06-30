@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment (keep examples)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.suo
+
+# NestJS
+api/dist/
+
+# Vite / React
+admin/dist/
+admin/dist-ssr/
+
+# Test / cache
+*.tsbuildinfo
+.eslintcache
+
+# Cursor / local tooling
+.cursor/
